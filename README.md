@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://renatobonettineto.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0a74ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
   <a href="https://www.linkedin.com/in/renato-bonetti-neto"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:bonettineto.renato03@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://www.instagram.com/bonettineto.renato/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -33,6 +34,88 @@ const renato = {
 - 🧪 Apaixonado por **qualidade de software** e **automação de testes**
 - 🏗️ Aplico boas práticas de arquitetura: **Page Objects**, **fixtures** e **preparação de dados via API**
 - 📈 Em evolução constante em testes de interface, testes de API e frameworks escaláveis
+
+<p align="center">
+  <a href="https://renatobonettineto.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Conhe%C3%A7a%20meu%20portf%C3%B3lio-renatobonettineto.github.io-0a74ff?style=for-the-badge" alt="Conheça meu portfólio"/></a>
+</p>
+
+---
+
+### 💼 Experiência profissional
+
+<table>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="assets/neo-sistemas.png" width="110" alt="Neo Sistemas"/><br><br>
+      <img src="https://img.shields.io/badge/set/2025%20%E2%86%92%20hoje-0a74ff?style=flat-square" alt="set/2025 → hoje"/>
+    </td>
+    <td valign="top">
+      <h3>Analista de Qualidade de Software (QA) &nbsp;<img src="https://img.shields.io/badge/atual-45ba63?style=flat-square" alt="atual"/></h3>
+      <b>🏢 Neo Sistemas</b><br><br>
+      Qualidade de sistemas ERP (comercial, financeiro, fiscal, contábil, logística, custos, frota e produção). Testes funcionais, exploratórios, regressivos, de integração e de APIs REST; validação de dados com SQL; automação E2E com Playwright + TypeScript (POM, fixtures, massas via API) e desenvolvimento do <b>QA-Recorder</b> (Electron, React, Node.js).<br><br>
+      <code>Playwright</code> <code>TypeScript</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code> <code>Git</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="assets/neo-sistemas.png" width="110" alt="Neo Sistemas"/><br><br>
+      <img src="https://img.shields.io/badge/jun/2024%20%E2%86%92%20set/2025-5a6b8c?style=flat-square" alt="jun/2024 → set/2025"/>
+    </td>
+    <td valign="top">
+      <h3>Analista de Suporte a Sistemas ERP</h3>
+      <b>🏢 Neo Sistemas</b><br><br>
+      Suporte a ERP nos módulos financeiro, fiscal e operacional: diagnóstico de incidentes, investigação de causa raiz e consultas SQL para validar dados e corrigir inconsistências.<br><br>
+      <code>ERP</code> <code>PostgreSQL</code> <code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet"/><br><br>
+      <img src="https://img.shields.io/badge/abr/2024%20%E2%86%92%20jul/2024-5a6b8c?style=flat-square" alt="abr/2024 → jul/2024"/>
+    </td>
+    <td valign="top">
+      <h3>Analista de NOC</h3>
+      <b>🏢 MKM Internet Solution Provider</b><br><br>
+      Monitoramento de infraestrutura de rede, análise de alertas, identificação de falhas e escalonamento de incidentes.<br><br>
+      <code>Redes</code> <code>Monitoramento</code> <code>Incidentes</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet"/><br><br>
+      <img src="https://img.shields.io/badge/jan/2023%20%E2%86%92%20abr/2024-5a6b8c?style=flat-square" alt="jan/2023 → abr/2024"/>
+    </td>
+    <td valign="top">
+      <h3>Técnico de Apoio ao Usuário de Informática</h3>
+      <b>🏢 MKM Internet Solution Provider</b><br><br>
+      Suporte técnico remoto e presencial, com diagnóstico de problemas em sistemas, hardware e conectividade.<br><br>
+      <code>Suporte técnico</code> <code>Diagnóstico</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🏭 Experiências anteriores na indústria (2018 – 2022)</b></summary>
+<br>
+
+| Período | Cargo | Empresa |
+|---|---|---|
+| jul/2022 – dez/2022 | Planejamento e Controle de Produção | Grupo IBMF — Arquitech / Metasul |
+| jul/2021 – jul/2022 | Auxiliar de Almoxarifado | Grupo IBMF — Arquitech / Metasul |
+| jan/2020 – jul/2021 | Alimentador de Linha de Produção | Grupo IBMF — Arquitech / Metasul |
+| ago/2018 – dez/2019 | Alimentador de Linha de Produção (Aprendiz) | SENAI/SC |
+
+</details>
+
+---
+
+### 🎓 Formação e certificações
+
+- 🎓 **Pós-graduação em Engenharia de Software** · PUC Minas · <sub>2026 – 2028 (em andamento)</sub>
+- 🎓 **Bacharelado em Sistemas de Informação** · UNIBAVE · <sub>2022 – 2025</sub>
+- 🏅 **Software Quality Assurance** · TestDome · <sub>[ver certificado](https://www.testdome.com/certificates/a3bbce2cc4334fa88a5f0beefd3f3e2b)</sub>
+
+<sub>Todas as certificações e cursos estão no [portfólio](https://renatobonettineto.github.io/).</sub>
 
 ---
 
