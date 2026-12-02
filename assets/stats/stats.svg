@@ -11,11 +11,11 @@
   <text x="25" y="35" class="title">Estatísticas no GitHub</text>
   <g transform="translate(25, 68)">
     <text x="0" y="0" class="label">⚡  Contribuições (12 meses)</text>
-    <text x="245" y="0" class="value" text-anchor="end">502</text>
+    <text x="245" y="0" class="value" text-anchor="end">506</text>
   </g>
   <g transform="translate(25, 94)">
     <text x="0" y="0" class="label">📝  Commits (12 meses)</text>
-    <text x="245" y="0" class="value" text-anchor="end">96</text>
+    <text x="245" y="0" class="value" text-anchor="end">100</text>
   </g>
   <g transform="translate(25, 120)">
     <text x="0" y="0" class="label">🔀  Pull requests (12 meses)</text>
