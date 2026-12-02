@@ -43,53 +43,61 @@ const renato = {
 
 ### 💼 Experiência profissional
 
+<!-- EXPERIENCE:START -->
 <table>
   <tr>
     <td width="150" align="center" valign="middle">
       <img src="assets/neo-sistemas.png" width="110" alt="Neo Sistemas"/><br><br>
-      <img src="https://img.shields.io/badge/set/2025%20%E2%86%92%20hoje-0a74ff?style=flat-square" alt="set/2025 → hoje"/>
+      <img src="https://img.shields.io/badge/set%2F2025%20%E2%86%92%20hoje-0a74ff?style=flat-square" alt="set/2025 → hoje"/>
     </td>
     <td valign="top">
       <h3>Analista de Qualidade de Software (QA) &nbsp;<img src="https://img.shields.io/badge/atual-45ba63?style=flat-square" alt="atual"/></h3>
       <b>🏢 Neo Sistemas</b><br><br>
-      Qualidade de sistemas ERP (comercial, financeiro, fiscal, contábil, logística, custos, frota e produção). Testes funcionais, exploratórios, regressivos, de integração e de APIs REST; validação de dados com SQL; automação E2E com Playwright + TypeScript (POM, fixtures, massas via API) e desenvolvimento do <b>QA-Recorder</b> (Electron, React, Node.js).<br><br>
-      <code>Playwright</code> <code>TypeScript</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code> <code>Git</code>
+      Qualidade de sistemas ERP nos módulos comercial, financeiro, fiscal, contábil, logístico, de custos, frota e produção.
+      <ul>
+        <li>Análise de requisitos e regras de negócio, planejamento e execução de testes funcionais, exploratórios, regressivos, de integração e APIs REST, incluindo cenários positivos, negativos, autenticação e tratamento de erros.</li>
+        <li>Validação de dados e cálculos com SQL e PostgreSQL, investigação, registro, acompanhamento e reteste de defeitos em colaboração com o desenvolvimento.</li>
+        <li>Automação E2E com Playwright e TypeScript, utilizando Page Object Model, fixtures e preparação de massas de dados via API.</li>
+        <li>Desenvolvimento e evolução do QA-Recorder com Electron, React, Node.js e Playwright para gravar interações, gerar testes e gerenciar massas de dados e reproduzir cenários de teste.</li>
+        <li>Versionamento com Git e GitHub e participação na padronização e melhoria dos processos de QA.</li>
+      </ul>
+      <code>Playwright</code> <code>TypeScript</code> <code>QA Automation</code> <code>Quality Engineering</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code>
     </td>
   </tr>
   <tr>
     <td width="150" align="center" valign="middle">
       <img src="assets/neo-sistemas.png" width="110" alt="Neo Sistemas"/><br><br>
-      <img src="https://img.shields.io/badge/jun/2024%20%E2%86%92%20set/2025-5a6b8c?style=flat-square" alt="jun/2024 → set/2025"/>
+      <img src="https://img.shields.io/badge/jun%2F2024%20%E2%86%92%20set%2F2025-5a6b8c?style=flat-square" alt="jun/2024 → set/2025"/>
     </td>
     <td valign="top">
       <h3>Analista de Suporte a Sistemas ERP</h3>
       <b>🏢 Neo Sistemas</b><br><br>
-      Suporte a ERP nos módulos financeiro, fiscal e operacional: diagnóstico de incidentes, investigação de causa raiz e consultas SQL para validar dados e corrigir inconsistências.<br><br>
-      <code>ERP</code> <code>PostgreSQL</code> <code>SQL</code>
+      Suporte técnico a sistemas ERP nos módulos financeiro, fiscal e operacional, com análise de regras de negócio, diagnóstico de incidentes e investigação da causa raiz. Consultas SQL em PostgreSQL para conferir registros, validar informações e apoiar a correção de inconsistências. Atendimento e orientação a usuários, registro e documentação de chamados e acompanhamento das soluções junto à equipe técnica.<br><br>
+      <code>ERP</code> <code>PostgreSQL</code> <code>SQL</code> <code>Análise de problemas</code> <code>Atendimento Técnico</code>
     </td>
   </tr>
   <tr>
     <td width="150" align="center" valign="middle">
-      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet"/><br><br>
-      <img src="https://img.shields.io/badge/abr/2024%20%E2%86%92%20jul/2024-5a6b8c?style=flat-square" alt="abr/2024 → jul/2024"/>
+      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet Solution Provider"/><br><br>
+      <img src="https://img.shields.io/badge/abr%2F2024%20%E2%86%92%20jul%2F2024-5a6b8c?style=flat-square" alt="abr/2024 → jul/2024"/>
     </td>
     <td valign="top">
       <h3>Analista de NOC</h3>
       <b>🏢 MKM Internet Solution Provider</b><br><br>
-      Monitoramento de infraestrutura de rede, análise de alertas, identificação de falhas e escalonamento de incidentes.<br><br>
-      <code>Redes</code> <code>Monitoramento</code> <code>Incidentes</code>
+      Monitoramento da infraestrutura de rede em NOC, com análise de alertas, verificação de disponibilidade e identificação de falhas e degradações de serviço. Apoio à resolução e ao escalonamento de incidentes conforme procedimentos técnicos, acompanhamento de indicadores e registro de ocorrências.<br><br>
+      <code>Redes de computadores</code> <code>Monitoração de sistemas</code> <code>Análise de Incidentes</code> <code>Gestão de infraestrutura de TI</code> <code>Comunicação técnica</code>
     </td>
   </tr>
   <tr>
     <td width="150" align="center" valign="middle">
-      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet"/><br><br>
-      <img src="https://img.shields.io/badge/jan/2023%20%E2%86%92%20abr/2024-5a6b8c?style=flat-square" alt="jan/2023 → abr/2024"/>
+      <img src="assets/mkm-internet.png" width="80" alt="MKM Internet Solution Provider"/><br><br>
+      <img src="https://img.shields.io/badge/jan%2F2023%20%E2%86%92%20abr%2F2024-5a6b8c?style=flat-square" alt="jan/2023 → abr/2024"/>
     </td>
     <td valign="top">
       <h3>Técnico de Apoio ao Usuário de Informática</h3>
       <b>🏢 MKM Internet Solution Provider</b><br><br>
-      Suporte técnico remoto e presencial, com diagnóstico de problemas em sistemas, hardware e conectividade.<br><br>
-      <code>Suporte técnico</code> <code>Diagnóstico</code>
+      Suporte técnico remoto e presencial a usuários, com diagnóstico e resolução de problemas em sistemas, hardware e conectividade. Orientação técnica, registro e acompanhamento de chamados, com comunicação das soluções aplicadas e apoio à continuidade das atividades dos usuários.<br><br>
+      <code>Comunicação</code> <code>Suporte técnico</code> <code>Atendimento ao cliente</code> <code>Diagnóstico de Problemas</code> <code>Tecnologia da informação</code>
     </td>
   </tr>
 </table>
@@ -103,9 +111,10 @@ const renato = {
 | jul/2022 – dez/2022 | Planejamento e Controle de Produção | Grupo IBMF — Arquitech / Metasul |
 | jul/2021 – jul/2022 | Auxiliar de Almoxarifado | Grupo IBMF — Arquitech / Metasul |
 | jan/2020 – jul/2021 | Alimentador de Linha de Produção | Grupo IBMF — Arquitech / Metasul |
-| ago/2018 – dez/2019 | Alimentador de Linha de Produção (Aprendiz) | SENAI/SC |
+| ago/2018 – dez/2019 | Alimentador de Linha de Produção | SENAI/SC |
 
 </details>
+<!-- EXPERIENCE:END -->
 
 ---
 
