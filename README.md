@@ -17,6 +17,10 @@
   <img src="https://komarev.com/ghpvc/?username=RenatoBonettiNeto&style=flat-square&color=0a74ff&label=visitas" alt="Visitas ao perfil"/>
 </p>
 
+<p align="center">
+  <b>🇧🇷 Português</b> · <a href="README.en.md">🇺🇸 English</a>
+</p>
+
 ---
 
 ### 👋 Sobre mim
