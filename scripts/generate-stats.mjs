@@ -77,6 +77,8 @@ for (let i = days.length - 1; i >= 0; i--) {
   else break;
 }
 
+const activeDays = days.filter((d) => d.contributionCount > 0).length;
+
 const stars = user.repositories.nodes.reduce((s, r) => s + r.stargazerCount, 0);
 
 const langs = new Map();
@@ -116,25 +118,32 @@ ${body}
 
 // ---------- card 1: números ----------
 function statsCard() {
+  // O token do Action só enxerga repositórios públicos: o que foi feito em
+  // repositórios privados chega apenas como restrictedContributionsCount.
+  // Linhas com valor zero são omitidas, e o card mostra no máximo 6.
   const rows = [
     ["⚡", "Contribuições (12 meses)", cc.contributionCalendar.totalContributions],
-    ["📝", "Commits (12 meses)", cc.totalCommitContributions],
+    ["📝", "Commits públicos (12 meses)", cc.totalCommitContributions],
+    ["🔒", "Contribuições privadas (12 meses)", cc.restrictedContributionsCount],
     ["🔀", "Pull requests (12 meses)", cc.totalPullRequestContributions],
+    ["📅", "Dias com contribuição (12 meses)", activeDays],
     ["📦", "Repositórios públicos", user.repositories.totalCount],
     ["⭐", "Estrelas recebidas", stars],
     ["👥", "Seguidores", user.followers.totalCount],
-  ];
+  ]
+    .filter(([, , value]) => value > 0)
+    .slice(0, 6);
   const lines = rows
     .map(
       ([icon, label, value], i) => `  <g transform="translate(25, ${68 + i * 26})">
     <text x="0" y="0" class="label">${icon}  ${esc(label)}</text>
-    <text x="245" y="0" class="value" text-anchor="end">${fmt(value)}</text>
+    <text x="275" y="0" class="value" text-anchor="end">${fmt(value)}</text>
   </g>`,
     )
     .join("\n");
 
-  const streak = `  <line x1="295" y1="55" x2="295" y2="205" stroke="${THEME.border}"/>
-  <g transform="translate(395, 0)" text-anchor="middle">
+  const streak = `  <line x1="320" y1="55" x2="320" y2="205" stroke="${THEME.border}"/>
+  <g transform="translate(408, 0)" text-anchor="middle">
     <circle cx="0" cy="105" r="42" fill="none" stroke="${THEME.blue}" stroke-width="5"/>
     <text x="0" y="115" class="big">${current}</text>
     <text x="0" y="170" class="label">🔥 Sequência atual</text>
