@@ -204,17 +204,22 @@ const renato = {
 ### 📊 Estatísticas
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RenatoBonettiNeto&theme=tokyonight" alt="Resumo do perfil"/>
+  <img width="49%" src="assets/stats/stats.svg" alt="Estatísticas do GitHub"/>
+  <img width="49%" src="assets/stats/languages.svg" alt="Linguagens mais usadas"/>
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RenatoBonettiNeto&theme=tokyonight" alt="Estatísticas do GitHub"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RenatoBonettiNeto&theme=tokyonight" alt="Linguagens mais usadas"/>
+  <img width="98%" src="assets/stats/activity.svg" alt="Atividade semanal"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RenatoBonettiNeto&theme=tokyonight&hide_border=true&border_radius=10&locale=pt_BR" alt="Sequência de contribuições"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RenatoBonettiNeto/RenatoBonettiNeto/output/github-snake-dark.svg"/>
+    <img width="98%" src="https://raw.githubusercontent.com/RenatoBonettiNeto/RenatoBonettiNeto/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições"/>
+  </picture>
 </p>
+
+<p align="center"><sub>Cards gerados todos os dias por um GitHub Action neste repositório.</sub></p>
 
 ---
 

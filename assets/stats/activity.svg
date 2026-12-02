@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Atividade semanal — 502 contribuições nos últimos 12 meses">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+    .title { font-size: 18px; font-weight: 600; fill: #70a5fd; }
+    .label { font-size: 13px; fill: #a9b1d6; }
+    .value { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .big { font-size: 28px; font-weight: 700; fill: #ffffff; }
+    .small { font-size: 11px; fill: #565f89; }
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="259" rx="10" fill="#1a1b27" stroke="#2a2e42"/>
+  <text x="25" y="35" class="title">Atividade semanal — 502 contribuições nos últimos 12 meses</text>
+  <defs>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a74ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#45ba63" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <line x1="50" y1="210" x2="975" y2="210" stroke="#2a2e42" stroke-dasharray="3 4"/>
+  <text x="42" y="214" class="small" text-anchor="end">0</text>
+  <line x1="50" y1="135" x2="975" y2="135" stroke="#2a2e42" stroke-dasharray="3 4"/>
+  <text x="42" y="139" class="small" text-anchor="end">29</text>
+  <line x1="50" y1="60" x2="975" y2="60" stroke="#2a2e42" stroke-dasharray="3 4"/>
+  <text x="42" y="64" class="small" text-anchor="end">57</text>
+  <path d="M50.0,210.0 L67.8,196.8 L85.6,210.0 L103.4,210.0 L121.2,210.0 L138.9,210.0 L156.7,210.0 L174.5,210.0 L192.3,210.0 L210.1,210.0 L227.9,210.0 L245.7,210.0 L263.5,210.0 L281.3,210.0 L299.0,210.0 L316.8,210.0 L334.6,210.0 L352.4,210.0 L370.2,210.0 L388.0,210.0 L405.8,210.0 L423.6,204.7 L441.3,210.0 L459.1,210.0 L476.9,210.0 L494.7,210.0 L512.5,210.0 L530.3,194.2 L548.1,204.7 L565.9,194.2 L583.7,188.9 L601.4,199.5 L619.2,186.3 L637.0,178.4 L654.8,183.7 L672.6,210.0 L690.4,204.7 L708.2,210.0 L726.0,210.0 L743.8,207.4 L761.5,104.7 L779.3,99.5 L797.1,107.4 L814.9,60.0 L832.7,146.8 L850.5,123.2 L868.3,138.9 L886.1,99.5 L903.8,175.8 L921.6,123.2 L939.4,144.2 L957.2,165.3 L975.0,96.8 L975.0,210 L50,210 Z" fill="url(#fill)"/>
+  <path d="M50.0,210.0 L67.8,196.8 L85.6,210.0 L103.4,210.0 L121.2,210.0 L138.9,210.0 L156.7,210.0 L174.5,210.0 L192.3,210.0 L210.1,210.0 L227.9,210.0 L245.7,210.0 L263.5,210.0 L281.3,210.0 L299.0,210.0 L316.8,210.0 L334.6,210.0 L352.4,210.0 L370.2,210.0 L388.0,210.0 L405.8,210.0 L423.6,204.7 L441.3,210.0 L459.1,210.0 L476.9,210.0 L494.7,210.0 L512.5,210.0 L530.3,194.2 L548.1,204.7 L565.9,194.2 L583.7,188.9 L601.4,199.5 L619.2,186.3 L637.0,178.4 L654.8,183.7 L672.6,210.0 L690.4,204.7 L708.2,210.0 L726.0,210.0 L743.8,207.4 L761.5,104.7 L779.3,99.5 L797.1,107.4 L814.9,60.0 L832.7,146.8 L850.5,123.2 L868.3,138.9 L886.1,99.5 L903.8,175.8 L921.6,123.2 L939.4,144.2 L957.2,165.3 L975.0,96.8" fill="none" stroke="#0a74ff" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="67.8" y="232" class="small" text-anchor="middle">dez</text>
+  <text x="138.9" y="232" class="small" text-anchor="middle">jan</text>
+  <text x="210.1" y="232" class="small" text-anchor="middle">fev</text>
+  <text x="281.3" y="232" class="small" text-anchor="middle">mar</text>
+  <text x="370.2" y="232" class="small" text-anchor="middle">abr</text>
+  <text x="441.3" y="232" class="small" text-anchor="middle">mai</text>
+  <text x="530.3" y="232" class="small" text-anchor="middle">jun</text>
+  <text x="601.4" y="232" class="small" text-anchor="middle">jul</text>
+  <text x="672.6" y="232" class="small" text-anchor="middle">ago</text>
+  <text x="761.5" y="232" class="small" text-anchor="middle">set</text>
+  <text x="832.7" y="232" class="small" text-anchor="middle">out</text>
+  <text x="903.8" y="232" class="small" text-anchor="middle">nov</text>
+  <text x="980" y="248" class="small" text-anchor="end">atualizado em 02/12/2026</text>
+</svg>
