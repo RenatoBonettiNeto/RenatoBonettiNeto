@@ -119,7 +119,7 @@ const renato = {
 
 ---
 
-### 🚀 Projeto em destaque
+### 🚀 Projetos
 
 <table>
   <tr>
@@ -137,6 +137,29 @@ const renato = {
         <li>Preparação de dados via API</li>
       </ul>
       <a href="https://github.com/RenatoBonettiNeto/playwright-e2e-framework"><b>➡️ Ver repositório</b></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🌐 Portfólio</h4>
+      <img src="https://img.shields.io/github/languages/top/RenatoBonettiNeto/RenatoBonettiNeto.github.io?style=flat-square&color=3178C6" alt="Linguagem principal"/><br><br>
+      Site pessoal em <b>React</b> + <b>TypeScript</b>, com testes E2E em <b>Playwright</b> e deploy automático no GitHub Pages.<br><br>
+      <a href="https://renatobonettineto.github.io/">🔗 Site</a> · <a href="https://github.com/RenatoBonettiNeto/RenatoBonettiNeto.github.io">📂 Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🍽️ Daily Diet API</h4>
+      <img src="https://img.shields.io/github/languages/top/RenatoBonettiNeto/daily-diet-api?style=flat-square&color=3178C6" alt="Linguagem principal"/><br><br>
+      API REST em <b>Node.js</b> + <b>TypeScript</b> com Fastify, Knex e Zod: registro de refeições e métricas da dieta.<br><br>
+      <a href="https://github.com/RenatoBonettiNeto/daily-diet-api">📂 Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🎯 Playwright Practice</h4>
+      <img src="https://img.shields.io/github/languages/top/RenatoBonettiNeto/playwright-practice-automation?style=flat-square&color=F7DF1E" alt="Linguagem principal"/><br><br>
+      Estudos de automação web com <b>Playwright</b> e JavaScript: cenários de login válido e inválido, com relatórios.<br><br>
+      <a href="https://github.com/RenatoBonettiNeto/playwright-practice-automation">📂 Código</a>
     </td>
   </tr>
 </table>
