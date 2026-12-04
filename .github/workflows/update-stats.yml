@@ -2,7 +2,7 @@ name: Atualizar estatísticas
 
 on:
   schedule:
-    - cron: "30 9 * * *" # todo dia, 06:30 no horário de Brasília
+    - cron: "37 0 * * *" # todo dia, 21:37 no horário de Brasília
   workflow_dispatch:
 
 permissions:
