@@ -107,11 +107,12 @@ const renato = {
 </table>
 
 <details>
-<summary><b>🏭 Experiências anteriores na indústria (2018 – 2022)</b></summary>
+<summary><b>🏭 Experiências anteriores na indústria (2018 – 2026)</b></summary>
 <br>
 
 | Período | Cargo | Empresa |
 |---|---|---|
+| abr/2026 – jun/2026 | Instrutor do curso “Banco de Dados” | UNIBAVE |
 | jul/2022 – dez/2022 | Planejamento e Controle de Produção | Grupo IBMF — Arquitech / Metasul |
 | jul/2021 – jul/2022 | Auxiliar de Almoxarifado | Grupo IBMF — Arquitech / Metasul |
 | jan/2020 – jul/2021 | Alimentador de Linha de Produção | Grupo IBMF — Arquitech / Metasul |
