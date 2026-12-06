@@ -11,23 +11,23 @@
   <text x="25" y="35" class="title">Estatísticas no GitHub</text>
   <g transform="translate(25, 68)">
     <text x="0" y="0" class="label">⚡  Contribuições (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">992</text>
+    <text x="275" y="0" class="value" text-anchor="end">1.002</text>
   </g>
   <g transform="translate(25, 94)">
     <text x="0" y="0" class="label">📝  Commits públicos (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">112</text>
+    <text x="275" y="0" class="value" text-anchor="end">131</text>
   </g>
   <g transform="translate(25, 120)">
     <text x="0" y="0" class="label">🔒  Contribuições privadas (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">875</text>
+    <text x="275" y="0" class="value" text-anchor="end">866</text>
   </g>
   <g transform="translate(25, 146)">
     <text x="0" y="0" class="label">📅  Dias com contribuição (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">81</text>
+    <text x="275" y="0" class="value" text-anchor="end">82</text>
   </g>
   <g transform="translate(25, 172)">
     <text x="0" y="0" class="label">📦  Repositórios públicos</text>
-    <text x="275" y="0" class="value" text-anchor="end">8</text>
+    <text x="275" y="0" class="value" text-anchor="end">9</text>
   </g>
   <g transform="translate(25, 198)">
     <text x="0" y="0" class="label">👥  Seguidores</text>
@@ -36,9 +36,9 @@
   <line x1="320" y1="55" x2="320" y2="205" stroke="#2a2e42"/>
   <g transform="translate(408, 0)" text-anchor="middle">
     <circle cx="0" cy="105" r="42" fill="none" stroke="#0a74ff" stroke-width="5"/>
-    <text x="0" y="115" class="big">12</text>
+    <text x="0" y="115" class="big">13</text>
     <text x="0" y="170" class="label">🔥 Sequência atual</text>
-    <text x="0" y="195" class="small">maior: 12 dias</text>
+    <text x="0" y="195" class="small">maior: 13 dias</text>
   </g>
-  <text x="475" y="228" class="small" text-anchor="end">atualizado em 05/12/2026</text>
+  <text x="475" y="228" class="small" text-anchor="end">atualizado em 06/12/2026</text>
 </svg>
