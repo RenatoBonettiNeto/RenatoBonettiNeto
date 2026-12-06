@@ -59,13 +59,13 @@ const renato = {
       <b>🏢 Neo Sistemas</b><br><br>
       Qualidade de sistemas ERP nos módulos comercial, financeiro, fiscal, contábil, logístico, de custos, frota e produção.
       <ul>
-        <li>Análise de requisitos e regras de negócio, planejamento e execução de testes funcionais, exploratórios, regressivos, de integração e APIs REST, incluindo cenários positivos, negativos, autenticação e tratamento de erros.</li>
-        <li>Validação de dados e cálculos com SQL e PostgreSQL, investigação, registro, acompanhamento e reteste de defeitos em colaboração com o desenvolvimento.</li>
-        <li>Automação E2E com Playwright e TypeScript, utilizando Page Object Model, fixtures e preparação de massas de dados via API.</li>
-        <li>Desenvolvimento e evolução do QA-Recorder com Electron, React, Node.js e Playwright para gravar interações, gerar testes e gerenciar massas de dados e reproduzir cenários de teste.</li>
-        <li>Versionamento com Git e GitHub e participação na padronização e melhoria dos processos de QA.</li>
+        <li>Análise de requisitos e regras de negócio e execução de testes funcionais, exploratórios, regressivos, de integração e de APIs REST, com cenários positivos e negativos.</li>
+        <li>Validação de dados e cálculos com SQL e PostgreSQL e acompanhamento de defeitos do registro ao reteste, junto ao desenvolvimento.</li>
+        <li>Automação E2E com Playwright e TypeScript, usando Page Object Model, fixtures e massas de dados via API.</li>
+        <li>Criação e evolução do NeoQA Recorder, ferramenta interna que grava o fluxo no navegador, gera o teste Playwright e organiza massas de dados e evidências por chamado.</li>
+        <li>Hoje ela é usada por um grupo restrito do suporte e já reduziu bastante o tempo dos meus retestes.</li>
       </ul>
-      <code>Playwright</code> <code>TypeScript</code> <code>QA Automation</code> <code>Quality Engineering</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code>
+      <code>Playwright</code> <code>TypeScript</code> <code>QA Automation</code> <code>Quality Engineering</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code> <code>Git e GitHub</code>
     </td>
   </tr>
   <tr>
@@ -107,16 +107,13 @@ const renato = {
 </table>
 
 <details>
-<summary><b>🏭 Experiências anteriores na indústria (2018 – 2026)</b></summary>
+<summary><b>🏭 Experiências anteriores na indústria (2022 – 2026)</b></summary>
 <br>
 
 | Período | Cargo | Empresa |
 |---|---|---|
 | abr/2026 – jun/2026 | Instrutor do curso “Banco de Dados” | UNIBAVE |
 | jul/2022 – dez/2022 | Planejamento e Controle de Produção | Grupo IBMF — Arquitech / Metasul |
-| jul/2021 – jul/2022 | Auxiliar de Almoxarifado | Grupo IBMF — Arquitech / Metasul |
-| jan/2020 – jul/2021 | Alimentador de Linha de Produção | Grupo IBMF — Arquitech / Metasul |
-| ago/2018 – dez/2019 | Alimentador de Linha de Produção | SENAI/SC |
 
 </details>
 <!-- EXPERIENCE:END -->
