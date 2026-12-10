@@ -11,7 +11,7 @@
   <text x="25" y="35" class="title">Estatísticas no GitHub</text>
   <g transform="translate(25, 68)">
     <text x="0" y="0" class="label">⚡  Contribuições (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">1.081</text>
+    <text x="275" y="0" class="value" text-anchor="end">1.106</text>
   </g>
   <g transform="translate(25, 94)">
     <text x="0" y="0" class="label">📝  Commits públicos (12 meses)</text>
@@ -19,7 +19,7 @@
   </g>
   <g transform="translate(25, 120)">
     <text x="0" y="0" class="label">🔒  Contribuições privadas (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">942</text>
+    <text x="275" y="0" class="value" text-anchor="end">967</text>
   </g>
   <g transform="translate(25, 146)">
     <text x="0" y="0" class="label">🔀  Pull requests (12 meses)</text>
@@ -27,7 +27,7 @@
   </g>
   <g transform="translate(25, 172)">
     <text x="0" y="0" class="label">📅  Dias com contribuição (12 meses)</text>
-    <text x="275" y="0" class="value" text-anchor="end">86</text>
+    <text x="275" y="0" class="value" text-anchor="end">87</text>
   </g>
   <g transform="translate(25, 198)">
     <text x="0" y="0" class="label">📦  Repositórios públicos</text>
@@ -36,9 +36,9 @@
   <line x1="320" y1="55" x2="320" y2="205" stroke="#2a2e42"/>
   <g transform="translate(408, 0)" text-anchor="middle">
     <circle cx="0" cy="105" r="42" fill="none" stroke="#0a74ff" stroke-width="5"/>
-    <text x="0" y="115" class="big">17</text>
+    <text x="0" y="115" class="big">18</text>
     <text x="0" y="170" class="label">🔥 Sequência atual</text>
-    <text x="0" y="195" class="small">maior: 17 dias</text>
+    <text x="0" y="195" class="small">maior: 18 dias</text>
   </g>
-  <text x="475" y="228" class="small" text-anchor="end">atualizado em 09/12/2026</text>
+  <text x="475" y="228" class="small" text-anchor="end">atualizado em 10/12/2026</text>
 </svg>
