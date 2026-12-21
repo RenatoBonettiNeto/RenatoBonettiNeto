@@ -36,9 +36,9 @@
   <line x1="320" y1="55" x2="320" y2="205" stroke="#2a2e42"/>
   <g transform="translate(408, 0)" text-anchor="middle">
     <circle cx="0" cy="105" r="42" fill="none" stroke="#0a74ff" stroke-width="5"/>
-    <text x="0" y="115" class="big">3</text>
+    <text x="0" y="115" class="big">0</text>
     <text x="0" y="170" class="label">🔥 Sequência atual</text>
     <text x="0" y="195" class="small">maior: 20 dias</text>
   </g>
-  <text x="475" y="228" class="small" text-anchor="end">atualizado em 20/12/2026</text>
+  <text x="475" y="228" class="small" text-anchor="end">atualizado em 21/12/2026</text>
 </svg>
