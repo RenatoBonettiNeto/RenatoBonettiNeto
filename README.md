@@ -57,15 +57,17 @@ const renato = {
     <td valign="top">
       <h3>Analista de Qualidade de Software (QA) &nbsp;<img src="https://img.shields.io/badge/atual-45ba63?style=flat-square" alt="atual"/></h3>
       <b>🏢 Neo Sistemas</b><br><br>
-      Qualidade de sistemas ERP nos módulos comercial, financeiro, fiscal, contábil, logístico, de custos, frota e produção.
+      Qualidade de sistemas ERP nos módulos comercial, financeiro, fiscal, contábil, custos, frota, produção e qualidade.
       <ul>
-        <li>Análise de requisitos e regras de negócio e execução de testes funcionais, exploratórios, regressivos, de integração e de APIs REST, com cenários positivos e negativos.</li>
+        <li>Análise de requisitos e regras de negócio e execução de testes funcionais, exploratórios, regressivos, de integração e de APIs REST, com cenários positivos e negativos, em aplicações desktop (Delphi), web (JSF e React) e mobile Android.</li>
         <li>Validação de dados e cálculos com SQL e PostgreSQL e acompanhamento de defeitos do registro ao reteste, junto ao desenvolvimento.</li>
-        <li>Automação E2E com Playwright e TypeScript, usando Page Object Model, fixtures e massas de dados via API.</li>
+        <li>Automação com Playwright e TypeScript: mais de 1.100 testes de smoke e fluxos E2E dos processos de faturamento, usando Page Object Model, fixtures, massas de dados via API e limpeza dos registros de teste no PostgreSQL.</li>
+        <li>Trabalho em fluxo de demandas no estilo Kanban, em ferramenta interna de chamados com status e prioridades, testando com base nos critérios de aceite e participando de retrospectivas; em projetos novos, atuo ainda durante o desenvolvimento.</li>
+        <li>Documentação técnica de alterações e novas funcionalidades do ERP, como NF-e, CT-e, duplicatas, comissões e estoque.</li>
         <li>Criação e evolução do NeoQA Recorder, ferramenta interna que grava o fluxo no navegador, gera o teste Playwright e organiza massas de dados e evidências por chamado.</li>
-        <li>Hoje ela é usada por um grupo restrito do suporte e já reduziu bastante o tempo dos meus retestes.</li>
+        <li>Hoje ela já é utilizada por pessoas dos times de qualidade, desenvolvimento e suporte e reduziu bastante o tempo dos meus retestes.</li>
       </ul>
-      <code>Playwright</code> <code>TypeScript</code> <code>QA Automation</code> <code>Quality Engineering</code> <code>APIs REST</code> <code>PostgreSQL</code> <code>SQL</code> <code>Git e GitHub</code>
+      <code>Playwright</code> <code>TypeScript</code> <code>QA Automation</code> <code>Quality Engineering</code> <code>APIs REST</code> <code>Postman</code> <code>PostgreSQL</code> <code>SQL</code> <code>Git e GitHub</code> <code>Kanban</code>
     </td>
   </tr>
   <tr>
